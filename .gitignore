@@ -1,0 +1,20 @@
+# Build outputs
+/arprift
+*.exe
+*.test
+*.out
+
+# Go tooling and local coverage data
+/vendor/
+/coverage/
+coverage.out
+
+# IDE and OS metadata
+/.idea/
+/.vscode/
+.DS_Store
+
+# Local environment files
+.env
+.env.*
+!.env.example
